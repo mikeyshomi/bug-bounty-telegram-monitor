@@ -93,25 +93,29 @@
   ],
   "checked": {
     "himalayas": 1795890316,
-    "jobicy": 1795969751,
-    "remotive": 1795969755,
-    "opentrain": 1795969755,
+    "jobicy": 1795992732,
+    "remotive": 1795992736,
+    "opentrain": 1795992736,
     "remoshift": 1795770084,
     "boqqs": 1793901515,
-    "remoteok": 1795969765,
-    "welo": 1795969765,
-    "rws": 1795969766,
-    "remotasks": 1795969767
+    "remoteok": 1795992746,
+    "welo": 1795992747,
+    "rws": 1795992750,
+    "remotasks": 1795992750
   },
   "initialized": true,
   "source_failures": {
     "boqqs": {
-      "last_attempt": 1795969764,
+      "last_attempt": 1795992746,
       "error": "HTTP 404"
     },
     "remoshift": {
-      "last_attempt": 1795969763,
+      "last_attempt": 1795992745,
       "error": "HTTP 503"
+    },
+    "himalayas": {
+      "last_attempt": 1795992726,
+      "error": "HTTP 429"
     }
   }
 }
