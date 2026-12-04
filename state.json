@@ -377,6 +377,7 @@
     "https://hackerone.com/solidus",
     "https://hackerone.com/sony",
     "https://hackerone.com/sorare",
+    "https://hackerone.com/spacexsi",
     "https://hackerone.com/spotify",
     "https://hackerone.com/stagingdoteverydotorg",
     "https://hackerone.com/starbucks",
@@ -1676,6 +1677,7 @@
     "https://zoom.us/docs/en-us/vulnerability-disclosure-policy.html"
   ],
   "self_hosted": [
+    "http://www.imago.cz/kontakt",
     "https://0din.ai/policy",
     "https://0x6c.com/security-policy",
     "https://a4teams.com/security",
@@ -2129,6 +2131,7 @@
     "https://www.kisters.eu/kisters_is_vulnerabilitydisclosurepolicy/",
     "https://www.kraken.com/features/security/bug-bounty",
     "https://www.kreezalid.com/privacy-policy",
+    "https://www.kubota.com/products/psirt/data/policy.pdf",
     "https://www.latticesemi.com/vulnerability-disclosure-policy",
     "https://www.lecturio.com/vulnerability-disclosure",
     "https://www.leeuwarden.nl/nl/responsible-disclosure",
@@ -2208,6 +2211,7 @@
     "https://www.sennheiser.com/en-de/product-security#vulnerability%20handling%20policy",
     "https://www.seznam.cz/.well-known/security-policy.html",
     "https://www.sika.net/sicherheitsluecke-melden/",
+    "https://www.skribble.com/security/disclosure",
     "https://www.snb.ch/en/particular/vdp",
     "https://www.solita.fi/security-policy.txt",
     "https://www.sophos.com/security",
