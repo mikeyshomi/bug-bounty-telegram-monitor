@@ -94,6 +94,7 @@
     "eebddcace9eb1703c0811e1acd783f634f11427d068947a481610d4e9ee52792",
     "ef2f9425896cfa8cffe98069ddcf3a8cc332d710ec07edf18ac507d9bcb598a1",
     "f0682a30d62b0d8b2b1a0aeadc50a80e7c0ec45f0d6dd26075935a7c7d85c345",
+    "f106a254df09ba634cde8c5d2407ae7aa88583f7e95d3eae99274c500ad96ba5",
     "f1e72f6ce4fb1f1e3bf3974754759f579196812c3dec431434f9acd601cd0ce3",
     "f5f1d3039c3a279a06d95db69021b387dac001e33d7bce51d9f41f669616a0ee",
     "f69922bb6253e562d9e72cf49a7532c37477d1a9177c3832d32dce8f8857b7fe",
@@ -104,30 +105,26 @@
     "fd890bacb5ee22cdca23527738624904e2031ffa149f794255839c309d68afdc"
   ],
   "checked": {
-    "himalayas": 1796393137,
-    "jobicy": 1796554197,
-    "remotive": 1796554202,
-    "opentrain": 1796554202,
+    "himalayas": 1796584432,
+    "jobicy": 1796584436,
+    "remotive": 1796584439,
+    "opentrain": 1796584439,
     "remoshift": 1796271345,
     "boqqs": 1793901515,
-    "remoteok": 1796554209,
-    "welo": 1796554209,
-    "rws": 1796554210,
-    "remotasks": 1796554211
+    "remoteok": 1796584447,
+    "welo": 1796584448,
+    "rws": 1796584455,
+    "remotasks": 1796584456
   },
   "initialized": true,
   "source_failures": {
     "boqqs": {
-      "last_attempt": 1796554208,
+      "last_attempt": 1796584447,
       "error": "HTTP 404"
     },
     "remoshift": {
-      "last_attempt": 1796554207,
+      "last_attempt": 1796584446,
       "error": "HTTP 503"
-    },
-    "himalayas": {
-      "last_attempt": 1796554190,
-      "error": "HTTP 429"
     }
   }
 }
