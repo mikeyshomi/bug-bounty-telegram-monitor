@@ -44,6 +44,7 @@
     "6677c105d7198efcb6ac7424dad72c5685d40b8f694bf314b16b91ba1b75cc7d",
     "6c4ee8c31e0362e35429f23dcbf55d4c9e2805611ae1895ba1dc10b87944c602",
     "73e7ffdf22388a0afc2ab847848ed1e9810cd1fd7663055497f1d29fdb7225f3",
+    "74fc392c5312cbe5551d271baee62276ff8ab3a40ce08fcfc3673236e32b0213",
     "750fb19a365d366249a292707158e4aca558847978b0ef3e6bfb49dff50f2b70",
     "764b01faa427ebb95008ff87d0b53129356551213c3ea1826018c99c05691c9b",
     "769993d27161c9bbdc52183db3a1089a5acf4cfeaf4c6ae90aa69156f86f32d7",
@@ -110,6 +111,7 @@
     "f106a254df09ba634cde8c5d2407ae7aa88583f7e95d3eae99274c500ad96ba5",
     "f1e72f6ce4fb1f1e3bf3974754759f579196812c3dec431434f9acd601cd0ce3",
     "f5f1d3039c3a279a06d95db69021b387dac001e33d7bce51d9f41f669616a0ee",
+    "f63e6a92f63b0b16625d3c716a665c10db974aae94685a3c3a3b73670d8e8a71",
     "f69922bb6253e562d9e72cf49a7532c37477d1a9177c3832d32dce8f8857b7fe",
     "f7da4ea3abc45a772ee133d65168dbda0e2f2270c63bbbc897fc5741a714ebfb",
     "f7f551d1ba13344080a10d03067664b3b687d41478a03dcf85a95420c9319e84",
@@ -119,21 +121,25 @@
   ],
   "checked": {
     "himalayas": 1797475539,
-    "jobicy": 1797500327,
-    "remotive": 1797500331,
-    "opentrain": 1797500332,
+    "jobicy": 1797524920,
+    "remotive": 1797524926,
+    "opentrain": 1797524926,
     "remoshift": 1797500337,
     "boqqs": 1793901515,
-    "remoteok": 1797500341,
-    "welo": 1797500341,
-    "rws": 1797500345,
-    "remotasks": 1797500346
+    "remoteok": 1797524941,
+    "welo": 1797524942,
+    "rws": 1797524943,
+    "remotasks": 1797524944
   },
   "initialized": true,
   "source_failures": {
     "boqqs": {
-      "last_attempt": 1797500340,
+      "last_attempt": 1797524941,
       "error": "HTTP 404"
+    },
+    "remoshift": {
+      "last_attempt": 1797524939,
+      "error": "HTTP 503"
     }
   }
 }
