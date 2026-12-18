@@ -81,8 +81,10 @@
     "a15dfb5cde09a4736cbf27e7a05c06325f8b05d3d8da829efeb2fc64e0b81b5b",
     "a6b7cc9dc42fe014518813c3988375030cc23dcc573a71d79e83ef778fa55e8c",
     "ac6ba15d0edbb0a665c0c3208662668981c2f9e62c962ac4c732d85300092271",
+    "ac93cda21a0fd28a13842be809fa81c676a9935a944a7d1f4c94a9114d5e2f93",
     "acb79dcc54247f80153b062282766d001d60c3682b6d0a02b4f769a31e7e16fa",
     "aeafaa6a87048c0af2524900abc1bb60f407721e0255a58213293da8a781f1c7",
+    "aefb30d675e3c44a34c481103145612cda0fa53cbe95dac85228a2b8ab469d51",
     "b113afdd5354e57acbb61b9c394571f2cb2a7642e8c09ed320884b94c09c6909",
     "b1ec2a1b3cdfdcabf4e71eebe19207d8d2bf8bef54930f9a0fb85d81c0424e8e",
     "b36ef4a0cce21c44d79c38df1773747545cc8e39e711cdeadbefd45b0183b9f1",
@@ -121,12 +123,12 @@
   ],
   "checked": {
     "himalayas": 1797573116,
-    "jobicy": 1797597101,
+    "jobicy": 1797616313,
     "remotive": 1797597106,
-    "opentrain": 1797597106,
+    "opentrain": 1797616317,
     "remoshift": 1797597111,
     "boqqs": 1793901515,
-    "remoteok": 1797597115,
+    "remoteok": 1797616325,
     "welo": 1797597116,
     "rws": 1797597116,
     "remotasks": 1797597117
@@ -136,6 +138,10 @@
     "boqqs": {
       "last_attempt": 1797597114,
       "error": "HTTP 404"
+    },
+    "remoshift": {
+      "last_attempt": 1797616324,
+      "error": "HTTP 503"
     }
   }
 }
