@@ -123,12 +123,12 @@
   ],
   "checked": {
     "himalayas": 1797763467,
-    "jobicy": 1797809192,
+    "jobicy": 1797820597,
     "remotive": 1797809196,
-    "opentrain": 1797809196,
+    "opentrain": 1797820601,
     "remoshift": 1797742137,
     "boqqs": 1793901515,
-    "remoteok": 1797809200,
+    "remoteok": 1797820611,
     "welo": 1797809200,
     "rws": 1797809202,
     "remotasks": 1797809202
@@ -140,7 +140,7 @@
       "error": "HTTP 404"
     },
     "remoshift": {
-      "last_attempt": 1797796739,
+      "last_attempt": 1797820610,
       "error": "HTTP 503"
     }
   }
